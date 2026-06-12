@@ -7,8 +7,11 @@ from django.template.defaultfilters import title
 
 def index(request):
     title = 'Hello World !'
-    content = 'My first blog !'
+    content = 'My first blog on this page!'
     return render(request, 'blog/index.html', {'title': title, 'content': content}, )
 
+
 def post(request):
-    return HttpResponse("<h4>It's a first post</h4")
+    title = ':My blog'
+    content = 'List of articles!'
+    return render(request, 'blog/post.html', {'title': title, 'content': content}, )
